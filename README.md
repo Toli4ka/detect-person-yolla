@@ -92,3 +92,14 @@ python person_anonymizer.py -m black
 2. **Detect** — YOLO model identifies persons in each frame
 3. **Anonymize** — Applies selected method to detected regions
 4. **Display** — Shows processed video with matplotlib
+
+## 📋 TODO
+
+### GUI Interface 
+- [ ] Add real-time GUI controls for adjusting parameters during live video
+- [ ] Keyboard shortcuts for switching anonymization methods (1=pixel, 2=blur, 3=black)
+- [ ] Slider for adjusting strength on the fly
+- [ ] Toggle bounding boxes with keypress
+- [ ] Pause/resume video processing
+- [ ] Build a proper GUI using Tkinter, PyQt, or Gradio
+- [ ] Settings panel with all parameters
